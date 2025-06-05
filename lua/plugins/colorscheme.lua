@@ -3,11 +3,10 @@ return {
     main = 'everforest',
     lazy = false,
     priority = 1000,
-    config = {
+    opts = {
         background = 'hard',
         float_style = 'dim',
         on_highlights = function(hl, palette)
-            -- palette = { aqua , bg0 , bg1 , bg2 , bg3 , bg4 , bg5 , bg_blue , bg_dim , bg_green , bg_red , bg_visual , bg_yellow , blue , fg , green , grey0 , grey1 , grey2 , none , orange , purple , red , statusline1 , statusline2 , statusline3 , yellow }
             hl.CurrentWord = { underline = true }
 
             hl.TelescopeBorder = { bg = palette.bg_dim, fg = palette.bg_dim }
